@@ -131,7 +131,7 @@
 	status = "okay";
 
 	panel: panel@0 {
-		compatible = "jdi,s6d1fa4x01-5p2";
+		compatible = "nubia,nx549j-panel";
 		reg = <0>;
 
 		pinctrl-0 = <&pmx_mdss_default>;
