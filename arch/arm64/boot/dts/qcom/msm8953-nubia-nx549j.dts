@@ -128,15 +128,18 @@
 &mdss_dsi0 {
 	vdda-supply = <&pm8953_s3>;
 	vddio-supply = <&pm8953_l6>;
+
+	pinctrl-0 = <&pmx_mdss_default>;
+	pinctrl-1 = <&pmx_mdss_sleep>;
+	pinctrl-names = "default", "sleep";
+
 	status = "okay";
 
 	panel: panel@0 {
 		compatible = "nubia,nx549j-panel";
 		reg = <0>;
 
-		pinctrl-0 = <&pmx_mdss_default>;
-		pinctrl-1 = <&pmx_mdss_sleep>;
-		pinctrl-names = "default", "sleep";
+		backlight = <&pmi8950_wled>;
 
 		reset-gpios = <&tlmm 61 GPIO_ACTIVE_LOW>;
 
